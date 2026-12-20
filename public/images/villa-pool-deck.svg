@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="pd-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c7975"/>
+      <stop offset="100%" stop-color="#1f4d4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#pd-water)"/>
+  <!-- Stone Pool Edge -->
+  <rect x="0" y="0" width="800" height="82" fill="#d9ceb8"/>
+  <rect x="0" y="82" width="800" height="14" fill="#b8aa90"/>
+  <!-- Water Ripples -->
+  <ellipse cx="400" cy="300" rx="220" ry="90" stroke="#c8ece4" stroke-width="2" opacity="0.35"/>
+  <ellipse cx="400" cy="300" rx="275" ry="118" stroke="#c8ece4" stroke-width="1.5" opacity="0.22"/>
+  <!-- Floating Breakfast Rattan Tray -->
+  <ellipse cx="400" cy="300" rx="145" ry="86" fill="#9c6b39"/>
+  <ellipse cx="400" cy="296" rx="128" ry="74" fill="#c7955e"/>
+  <circle cx="345" cy="276" r="28" fill="#faf7f0"/>
+  <circle cx="345" cy="276" r="17" fill="#e6a145"/>
+  <circle cx="430" cy="274" r="32" fill="#faf7f0"/>
+  <circle cx="426" cy="270" r="12" fill="#59824f"/>
+  <circle cx="440" cy="282" r="9" fill="#d96b43"/>
+  <circle cx="388" cy="332" r="24" fill="#faf7f0"/>
+  <circle cx="388" cy="332" r="14" fill="#704224"/>
+  <circle cx="468" cy="322" r="14" fill="#faf7f0"/>
+  <circle cx="468" cy="322" r="7" fill="#f3c753"/>
+</svg>

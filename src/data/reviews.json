@@ -1,0 +1,57 @@
+{
+  "reviews": [
+    {
+      "id": "rev-1",
+      "name": "Clara Santoso",
+      "origin": "Jakarta",
+      "unitName": "Arunika Ridge Pool Villa",
+      "stayMonth": "November 2026",
+      "rating": 5,
+      "quote": "Pilih tanggal, tambah floating breakfast, bayar DP 40% langsung dapat kode booking tanpa tunggu balasan chat. Saat tiba, pemandangan lembahnya persis menenangkan."
+    },
+    {
+      "id": "rev-2",
+      "name": "Bagus Pratama",
+      "origin": "Yogyakarta",
+      "unitName": "Sawah Garden Suite",
+      "stayMonth": "Oktober 2026",
+      "rating": 5,
+      "quote": "Harganya jauh lebih transparan dibanding aplikasi lain. Kalender langsung memperlihatkan malam mana yang kosong dan mana yang penuh, jadi rencana perjalanan rapi."
+    },
+    {
+      "id": "rev-3",
+      "name": "Mei-Ling Tan",
+      "origin": "Surabaya",
+      "unitName": "Teak Family Residence",
+      "stayMonth": "September 2026",
+      "rating": 5,
+      "quote": "Kami menginap bersama orang tua. Kamar jati luas, air kolam hangat bersih, dan instruksi check-in pada tiket digital sangat jelas sampai ke titik jemput."
+    }
+  ],
+  "comparison": [
+    {
+      "id": "price",
+      "label": "Harga per malam",
+      "directValue": "Tanpa komisi OTA (hemat 15–20%)",
+      "otaValue": "Termasuk markup & biaya layanan"
+    },
+    {
+      "id": "dp",
+      "label": "Skema pembayaran",
+      "directValue": "DP 40% untuk kunci tanggal",
+      "otaValue": "Wajib bayar penuh di muka"
+    },
+    {
+      "id": "availability",
+      "label": "Akurasi jadwal",
+      "directValue": "Sinkron langsung anti-double booking",
+      "otaValue": "Sering tertunda saat high season"
+    },
+    {
+      "id": "reschedule",
+      "label": "Bantuan perubahan jadwal",
+      "directValue": "Langsung ke tim villa via WhatsApp",
+      "otaValue": "Harus melalui antrean pusat bantuan"
+    }
+  ]
+}

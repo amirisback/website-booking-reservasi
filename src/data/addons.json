@@ -1,0 +1,47 @@
+[
+  {
+    "id": "floating-breakfast",
+    "name": "Floating Breakfast",
+    "description": "Sarapan Bali & kontinental disajikan di atas nampan rotan mengapung untuk dua tamu.",
+    "price": 320000,
+    "unitLabel": "per sajian",
+    "duration": "07.30 – 10.00 WITA",
+    "category": "dining"
+  },
+  {
+    "id": "balinese-spa-90",
+    "name": "Balinese Aromatherapy Spa",
+    "description": "Pijat tubuh menyeluruh 90 menit dengan minyak cendana & frangipani di paviliun villa.",
+    "price": 450000,
+    "unitLabel": "per orang",
+    "duration": "90 menit",
+    "category": "spa"
+  },
+  {
+    "id": "airport-pickup",
+    "name": "Airport Pickup Bandara Ngurah Rai",
+    "description": "Penjemputan privat menggunakan SUV ber-AC langsung dari bandara menuju Villa Arunika.",
+    "price": 480000,
+    "unitLabel": "sekali jalan",
+    "duration": "± 75 menit perjalanan",
+    "category": "transport"
+  },
+  {
+    "id": "private-yoga",
+    "name": "Private Sunrise Yoga",
+    "description": "Sesi hatha & pernapasan bersama instruktur bersertifikat di dek kayu menghadap lembah.",
+    "price": 390000,
+    "unitLabel": "per sesi",
+    "duration": "60 menit",
+    "category": "wellness"
+  },
+  {
+    "id": "candlelight-dinner",
+    "name": "Candlelight Terrace Dinner",
+    "description": "Makan malam 4 menu lokal musiman dengan lilin lebah alami di teras privat.",
+    "price": 780000,
+    "unitLabel": "per pasangan",
+    "duration": "18.30 – 21.00 WITA",
+    "category": "dining"
+  }
+]

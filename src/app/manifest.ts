@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "Villa Arunika Ubud",
+    short_name: "Arunika",
+    description:
+      "Booking langsung boutique villa & retreat di Ubud, Bali. Kalender real-time anti-double booking dan konfirmasi kode reservasi instan tanpa komisi OTA.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#faf9f5",
+    theme_color: "#14532d",
     icons: [
       {
         src: "/icon-192x192.png",

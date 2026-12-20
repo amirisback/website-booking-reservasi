@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="ft-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebe6d8"/>
+      <stop offset="100%" stop-color="#d2dfd3"/>
+    </linearGradient>
+    <linearGradient id="ft-water" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4e8983"/>
+      <stop offset="100%" stop-color="#2a605d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#ft-sky)"/>
+  <path d="M0 250 Q200 185 400 220 T800 210 L800 540 L0 540 Z" fill="#2c573c"/>
+  <!-- Left Pavilion -->
+  <polygon points="60,210 225,140 390,210" fill="#8d5529"/>
+  <rect x="90" y="210" width="270" height="140" fill="#f0e7d6"/>
+  <rect x="115" y="232" width="220" height="118" fill="#f3d6a1"/>
+  <rect x="218" y="232" width="12" height="118" fill="#6f4320"/>
+  <!-- Right Pavilion -->
+  <polygon points="410,210 575,140 740,210" fill="#8d5529"/>
+  <rect x="440" y="210" width="270" height="140" fill="#f0e7d6"/>
+  <rect x="465" y="232" width="220" height="118" fill="#e8c88c"/>
+  <rect x="568" y="232" width="12" height="118" fill="#6f4320"/>
+  <!-- Shared Dining Terrace -->
+  <rect x="330" y="315" width="140" height="40" rx="4" fill="#704422"/>
+  <polygon points="40,350 760,350 790,382 10,382" fill="#d7cbb4"/>
+  <!-- Courtyard Pool -->
+  <polygon points="95,382 705,382 745,495 55,495" fill="url(#ft-water)"/>
+  <line x1="170" y1="420" x2="340" y2="420" stroke="#d5eee8" stroke-width="2" opacity="0.45"/>
+  <line x1="460" y1="455" x2="650" y2="455" stroke="#d5eee8" stroke-width="2" opacity="0.4"/>
+  <rect x="0" y="495" width="800" height="45" fill="#173823"/>
+</svg>

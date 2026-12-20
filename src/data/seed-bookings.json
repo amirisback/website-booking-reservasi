@@ -1,0 +1,130 @@
+[
+  {
+    "code": "ARU-2026-8412",
+    "unitId": "arunika-ridge-pool",
+    "unitName": "Arunika Ridge Pool Villa",
+    "checkIn": "2026-12-23",
+    "checkOut": "2026-12-26",
+    "nights": 3,
+    "guests": 2,
+    "checkInSlot": "14:00 WITA",
+    "checkOutSlot": "12:00 WITA",
+    "addonIds": ["floating-breakfast", "airport-pickup"],
+    "addonNames": ["Floating Breakfast", "Airport Pickup Bandara Ngurah Rai"],
+    "guest": {
+      "fullName": "Nadia Prameswari",
+      "email": "nadia.prameswari@contoh.id",
+      "phone": "081234567890",
+      "originCity": "Jakarta Selatan",
+      "specialRequest": "Mohon kamar menghadap timur dan sarapan bebas gluten."
+    },
+    "paymentOption": "dp",
+    "paymentStatus": "dp_paid",
+    "pricing": {
+      "nights": 3,
+      "weekdayNights": 2,
+      "weekendNights": 1,
+      "nightlyRates": [
+        { "date": "2026-12-23", "isWeekend": false, "rate": 1850000 },
+        { "date": "2026-12-24", "isWeekend": false, "rate": 1850000 },
+        { "date": "2026-12-25", "isWeekend": true, "rate": 2250000 }
+      ],
+      "accommodationSubtotal": 5950000,
+      "addonsSubtotal": 800000,
+      "totalAmount": 6750000,
+      "otaEstimate": 8840000,
+      "directSavings": 2090000,
+      "dpPercentage": 40,
+      "dpAmount": 2700000,
+      "paidAmount": 2700000,
+      "remainingBalance": 4050000
+    },
+    "createdAt": "2026-12-10T08:15:00.000Z",
+    "source": "seed"
+  },
+  {
+    "code": "ARU-2026-9054",
+    "unitId": "sawah-garden-suite",
+    "unitName": "Sawah Garden Suite",
+    "checkIn": "2026-12-28",
+    "checkOut": "2026-12-30",
+    "nights": 2,
+    "guests": 2,
+    "checkInSlot": "15:00 WITA",
+    "checkOutSlot": "12:00 WITA",
+    "addonIds": ["balinese-spa-90"],
+    "addonNames": ["Balinese Aromatherapy Spa"],
+    "guest": {
+      "fullName": "Raka Wijaya",
+      "email": "raka.wijaya@contoh.id",
+      "phone": "081987654321",
+      "originCity": "Bandung",
+      "specialRequest": "Check-in sedikit sore karena penerbangan siang."
+    },
+    "paymentOption": "full",
+    "paymentStatus": "fully_paid",
+    "pricing": {
+      "nights": 2,
+      "weekdayNights": 2,
+      "weekendNights": 0,
+      "nightlyRates": [
+        { "date": "2026-12-28", "isWeekend": false, "rate": 1150000 },
+        { "date": "2026-12-29", "isWeekend": false, "rate": 1150000 }
+      ],
+      "accommodationSubtotal": 2300000,
+      "addonsSubtotal": 450000,
+      "totalAmount": 2750000,
+      "otaEstimate": 3970000,
+      "directSavings": 1220000,
+      "dpPercentage": 40,
+      "dpAmount": 1100000,
+      "paidAmount": 2750000,
+      "remainingBalance": 0
+    },
+    "createdAt": "2026-12-12T11:30:00.000Z",
+    "source": "seed"
+  },
+  {
+    "code": "ARU-2027-1120",
+    "unitId": "teak-family-residence",
+    "unitName": "Teak Family Residence",
+    "checkIn": "2027-01-01",
+    "checkOut": "2027-01-04",
+    "nights": 3,
+    "guests": 4,
+    "checkInSlot": "14:00 WITA",
+    "checkOutSlot": "12:00 WITA",
+    "addonIds": ["airport-pickup", "floating-breakfast"],
+    "addonNames": ["Airport Pickup Bandara Ngurah Rai", "Floating Breakfast"],
+    "guest": {
+      "fullName": "Sinta & Dimas Kusuma",
+      "email": "sinta.kusuma@contoh.id",
+      "phone": "085611223344",
+      "originCity": "Surabaya",
+      "specialRequest": "Membawa 1 balita, mohon tambahan bantal kecil."
+    },
+    "paymentOption": "dp",
+    "paymentStatus": "dp_paid",
+    "pricing": {
+      "nights": 3,
+      "weekdayNights": 1,
+      "weekendNights": 2,
+      "nightlyRates": [
+        { "date": "2027-01-01", "isWeekend": true, "rate": 3500000 },
+        { "date": "2027-01-02", "isWeekend": true, "rate": 3500000 },
+        { "date": "2027-01-03", "isWeekend": false, "rate": 2950000 }
+      ],
+      "accommodationSubtotal": 9950000,
+      "addonsSubtotal": 800000,
+      "totalAmount": 10750000,
+      "otaEstimate": 13400000,
+      "directSavings": 2650000,
+      "dpPercentage": 40,
+      "dpAmount": 4300000,
+      "paidAmount": 4300000,
+      "remainingBalance": 6450000
+    },
+    "createdAt": "2026-12-15T04:00:00.000Z",
+    "source": "seed"
+  }
+]

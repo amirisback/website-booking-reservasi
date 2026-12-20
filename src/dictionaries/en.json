@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Villa Arunika Ubud",
     "loading": "Loading...",
     "error": "An error occurred",
     "retry": "Retry",
@@ -22,7 +22,10 @@
     "about": "About",
     "contact": "Contact",
     "menu": "Menu",
-    "language": "Language"
+    "language": "Language",
+    "services": "Villas & Packages",
+    "booking": "Booking",
+    "checkBooking": "Check Booking"
   },
   "theme": {
     "label": "Theme",
@@ -31,28 +34,89 @@
     "system": "System"
   },
   "home": {
-    "title": "Welcome",
-    "subtitle": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to",
+    "title": "Stillness of Sayan Valley, Booked Direct Without Middlemen",
+    "subtitle": "Check real-time availability on the calendar, pick your stay dates, and secure your villa with a 40% deposit and zero OTA commission.",
+    "description": "Jl. Raya Sanggingan, Kedewatan, Ubud, Bali",
     "templates": "Templates",
     "learning": "Learning Center",
-    "deployNow": "Deploy Now",
-    "documentation": "Documentation"
+    "deployNow": "Check Availability",
+    "documentation": "Browse Villas & Packages",
+    "unitsHeading": "Villas, Suites & Retreat Packages",
+    "unitsSubheading": "Four quiet spaces crafted from reclaimed teak and natural Ubud stone.",
+    "viewAllUnits": "View all units",
+    "compareHeading": "Why Book Direct at Arunika",
+    "compareSubheading": "Transparent scheduling, honest rates without app commission, and instant confirmation.",
+    "compareColFeature": "Benefit",
+    "compareColDirect": "Direct Booking",
+    "compareColOta": "Through OTA",
+    "galleryHeading": "Spaces Around Arunika",
+    "gallerySubheading": "Misty mornings above the Ayung valley to calm candlelit dinners on private terraces.",
+    "reviewsHeading": "Guest Stories",
+    "reviewsSubheading": "Direct reviews from guests who reserved through our official calendar.",
+    "ctaHeading": "Ready to lock your stay dates?",
+    "ctaSubheading": "Pick your dates on the real-time calendar, secure them with a 40% deposit, and receive an instant booking code."
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Progressive Web Application"
+    "title": "Villa Arunika Ubud — Direct Boutique Villa & Retreat Booking",
+    "description": "Book boutique villas and retreats in Ubud direct without OTA commissions. Real-time anti-double-booking calendar, automatic 40% deposit, and instant confirmation."
   },
   "error": {
     "notFound": "Page not found",
-    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "notFoundDescription": "Sorry, the page or reservation code you are looking for does not exist.",
     "serverError": "Server Error",
     "serverErrorDescription": "A server error occurred. Please try again later.",
     "goHome": "Go to Homepage"
   },
   "footer": {
-    "copyright": "© {year} Amir App. All rights reserved.",
-    "madeWith": "Made with"
+    "copyright": "© {year} Villa Arunika Ubud. All rights reserved.",
+    "madeWith": "Made with",
+    "address": "Jl. Raya Sanggingan No. 28, Kedewatan, Ubud, Gianyar, Bali 80571",
+    "hours": "Front desk 07:00 – 22:00 WITA · Check-in 14:00 · Check-out 12:00",
+    "navHeading": "Navigation",
+    "policyHeading": "Summary Policy",
+    "policyDp": "40% deposit locks dates immediately",
+    "policyReschedule": "Free reschedule up to 7 days prior",
+    "policyOta": "Guaranteed direct rate without OTA commission"
+  },
+  "services": {
+    "pageTitle": "Villas, Suites & Retreat Packages",
+    "pageSubtitle": "Compare capacity, amenities, and weekday or weekend rates before locking your dates.",
+    "allCategories": "All",
+    "villa": "Private Villa",
+    "suite": "Garden Suite",
+    "retreat": "Retreat Package",
+    "weekdayRate": "Weekday (Sun–Thu)",
+    "weekendRate": "Weekend (Fri–Sat)",
+    "perNight": "/ night",
+    "bookNow": "Book Now",
+    "availableLabel": "Available",
+    "limitedLabel": "Limited",
+    "bookedLabel": "Partially booked",
+    "capacityLabel": "guests",
+    "addonsHeading": "Optional Experiences (Add-ons)",
+    "addonsSubheading": "Can be added directly during the schedule step inside the booking flow."
+  },
+  "booking": {
+    "pageTitle": "Direct Reservation",
+    "pageSubtitle": "Select a unit, pick dates on the anti-double-booking calendar, then confirm with a 40% deposit or full payment.",
+    "stepUnit": "Choose Unit",
+    "stepSchedule": "Dates & Add-ons",
+    "stepGuest": "Guest Details",
+    "stepPayment": "Payment"
+  },
+  "confirmation": {
+    "pageTitle": "Reservation Confirmation",
+    "badge": "Reservation Confirmed",
+    "printButton": "Print / Save Ticket",
+    "whatsappButton": "Send to WhatsApp",
+    "checkInInstructions": "Check-in Instructions"
+  },
+  "lookup": {
+    "pageTitle": "Check Reservation Status",
+    "pageSubtitle": "Enter a booking code (e.g. ARU-2026-8412) or guest phone number to view ticket details and remaining balance.",
+    "placeholder": "Example: ARU-2026-8412 or 081234567890",
+    "searchButton": "Find Reservation",
+    "emptyState": "No search entered yet. You can also try the sample codes below."
   },
   "demo": {
     "title": "ID Encryption & Obfuscation",

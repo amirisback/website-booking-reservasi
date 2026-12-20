@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="rt-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3eadf"/>
+      <stop offset="100%" stop-color="#f7f0df"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#rt-sky)"/>
+  <circle cx="400" cy="185" r="95" fill="#f2cf93" opacity="0.65"/>
+  <path d="M0 290 Q240 215 480 265 T800 245 L800 540 L0 540 Z" fill="#3a6648"/>
+  <path d="M0 365 Q210 315 420 355 T800 325 L800 540 L0 540 Z" fill="#1b422a"/>
+  <!-- Bamboo Yoga Shala -->
+  <polygon points="120,210 400,105 680,210" fill="#a26c39"/>
+  <polygon points="165,210 400,126 635,210" fill="#c18b52"/>
+  <rect x="190" y="210" width="12" height="190" fill="#7c4e26"/>
+  <rect x="394" y="210" width="12" height="190" fill="#7c4e26"/>
+  <rect x="598" y="210" width="12" height="190" fill="#7c4e26"/>
+  <!-- Wooden Deck & Yoga Mats -->
+  <polygon points="110,400 690,400 740,455 60,455" fill="#b98958"/>
+  <rect x="240" y="416" width="110" height="22" rx="4" fill="#14532d"/>
+  <rect x="450" y="416" width="110" height="22" rx="4" fill="#14532d"/>
+  <rect x="372" y="410" width="56" height="32" rx="8" fill="#f4efe3"/>
+  <rect x="0" y="455" width="800" height="85" fill="#13311f"/>
+</svg>

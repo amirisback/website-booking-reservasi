@@ -1,50 +1,79 @@
+/* Hallmark · v2.0.0 — Villa Arunika Ubud · Tropical Calm Forest & Warm Teak */
 @import "tailwindcss";
 
 @variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #09090b;
+  --background: #faf9f5;
+  --foreground: #141c16;
   --card: #ffffff;
-  --card-foreground: #09090b;
+  --card-foreground: #141c16;
   --popover: #ffffff;
-  --popover-foreground: #09090b;
-  --primary: #18181b;
-  --primary-foreground: #fafafa;
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
-  --accent: #f4f4f5;
-  --accent-foreground: #18181b;
-  --destructive: #ef4444;
-  --destructive-foreground: #fafafa;
-  --border: #e4e4e7;
-  --input: #e4e4e7;
-  --ring: #18181b;
-  --radius: 0.5rem;
+  --popover-foreground: #141c16;
+  --primary: #14532d;
+  --primary-foreground: #faf9f5;
+  --secondary: #f2efe7;
+  --secondary-foreground: #1c2820;
+  --muted: #f2efe7;
+  --muted-foreground: #5c665f;
+  --accent: #e9e4d8;
+  --accent-foreground: #14532d;
+  --warm: #b45309;
+  --warm-foreground: #fffaf3;
+  --warm-soft: #fef3c7;
+  --destructive: #be123c;
+  --destructive-foreground: #fff1f2;
+  --border: #e3dfd4;
+  --input: #d7d2c4;
+  --ring: #14532d;
+  --radius: 0.75rem;
+
+  /* Calendar availability status tokens */
+  --status-available-bg: #ecfdf5;
+  --status-available-fg: #065f46;
+  --status-available-border: #a7f3d0;
+  --status-limited-bg: #fffbeb;
+  --status-limited-fg: #92400e;
+  --status-limited-border: #fcd34d;
+  --status-booked-bg: #fff1f2;
+  --status-booked-fg: #9f1239;
+  --status-booked-border: #fecdd3;
 }
 
 .dark {
-  --background: #09090b;
-  --foreground: #fafafa;
-  --card: #09090b;
-  --card-foreground: #fafafa;
-  --popover: #09090b;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #18181b;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
-  --muted-foreground: #a1a1aa;
-  --accent: #27272a;
-  --accent-foreground: #fafafa;
-  --destructive: #7f1d1d;
-  --destructive-foreground: #fafafa;
-  --border: #27272a;
-  --input: #27272a;
-  --ring: #d4d4d8;
+  --background: #0a0f0c;
+  --foreground: #f2f4ef;
+  --card: #111814;
+  --card-foreground: #f2f4ef;
+  --popover: #111814;
+  --popover-foreground: #f2f4ef;
+  --primary: #86efac;
+  --primary-foreground: #052e16;
+  --secondary: #18231c;
+  --secondary-foreground: #e5ebe6;
+  --muted: #18231c;
+  --muted-foreground: #9db0a2;
+  --accent: #1d2b22;
+  --accent-foreground: #bbf7d0;
+  --warm: #f59e0b;
+  --warm-foreground: #1f1302;
+  --warm-soft: #2e2009;
+  --destructive: #fb7185;
+  --destructive-foreground: #2b0610;
+  --border: #233028;
+  --input: #2a3a30;
+  --ring: #86efac;
+
+  /* Calendar availability status tokens (dark) */
+  --status-available-bg: #0a291b;
+  --status-available-fg: #86efac;
+  --status-available-border: #14532d;
+  --status-limited-bg: #2f2008;
+  --status-limited-fg: #fcd34d;
+  --status-limited-border: #78350f;
+  --status-booked-bg: #2d0d16;
+  --status-booked-fg: #fda4af;
+  --status-booked-border: #881337;
 }
 
 @theme inline {
@@ -62,21 +91,70 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-warm: var(--warm);
+  --color-warm-foreground: var(--warm-foreground);
+  --color-warm-soft: var(--warm-soft);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
+  --color-status-available-bg: var(--status-available-bg);
+  --color-status-available-fg: var(--status-available-fg);
+  --color-status-available-border: var(--status-available-border);
+  --color-status-limited-bg: var(--status-limited-bg);
+  --color-status-limited-fg: var(--status-limited-fg);
+  --color-status-limited-border: var(--status-limited-border);
+  --color-status-booked-bg: var(--status-booked-bg);
+  --color-status-booked-fg: var(--status-booked-fg);
+  --color-status-booked-border: var(--status-booked-border);
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-fraunces);
 }
 
+html,
 body {
+  overflow-x: clip;
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .print-card {
+    border: 1px solid #d4d4d8 !important;
+    box-shadow: none !important;
+  }
 }

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9e4d5"/>
+      <stop offset="48%" stop-color="#f6f1e3"/>
+      <stop offset="100%" stop-color="#d8e2d6"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5d59c" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d9944d" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b8f72"/>
+      <stop offset="100%" stop-color="#3c6248"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#366246"/>
+      <stop offset="100%" stop-color="#193d28"/>
+    </linearGradient>
+    <linearGradient id="pool" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#5d948c"/>
+      <stop offset="55%" stop-color="#3d7470"/>
+      <stop offset="100%" stop-color="#285857"/>
+    </linearGradient>
+    <linearGradient id="teak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e6232"/>
+      <stop offset="100%" stop-color="#6d3f1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <circle cx="880" cy="195" r="145" fill="url(#sun)"/>
+  <!-- Distant Mount Agung / Ridge -->
+  <path d="M0 365 C180 285 310 295 470 330 C640 368 820 220 980 245 C1080 260 1150 295 1200 315 L1200 720 L0 720 Z" fill="#9eb4a0" opacity="0.55"/>
+  <!-- Mid Mist Band -->
+  <rect x="0" y="340" width="1200" height="90" fill="#f3efe3" opacity="0.35"/>
+  <!-- Forest Hills -->
+  <path d="M0 430 C190 360 360 405 540 380 C740 352 930 315 1200 375 L1200 720 L0 720 Z" fill="url(#hill1)"/>
+  <path d="M0 500 C210 435 420 470 640 430 C860 390 1030 410 1200 445 L1200 720 L0 720 Z" fill="url(#hill2)"/>
+  <!-- Palm & Tropical Canopy Silhouettes -->
+  <g fill="#163722" opacity="0.88">
+    <circle cx="110" cy="485" r="56"/>
+    <circle cx="170" cy="500" r="46"/>
+    <circle cx="980" cy="435" r="64"/>
+    <circle cx="1065" cy="455" r="54"/>
+    <circle cx="1140" cy="440" r="48"/>
+    <circle cx="65" cy="520" r="42"/>
+  </g>
+  <!-- Villa Cantilevered Platform -->
+  <polygon points="190,485 785,485 835,515 160,515" fill="#d9cfb8"/>
+  <rect x="160" y="515" width="675" height="24" fill="#a8997e"/>
+  <!-- Teak Pavilion Roof -->
+  <polygon points="215,315 510,235 765,315 730,335 245,335" fill="url(#teak)"/>
+  <polygon points="235,335 740,335 740,348 235,348" fill="#513018"/>
+  <!-- Timber Pillars & Glass Facade -->
+  <rect x="275" y="348" width="420" height="137" fill="#2c3e32"/>
+  <rect x="295" y="362" width="175" height="123" fill="#f1d7a6" opacity="0.88"/>
+  <rect x="490" y="362" width="185" height="123" fill="#e9c88c" opacity="0.72"/>
+  <rect x="268" y="348" width="14" height="137" fill="#7a4923"/>
+  <rect x="474" y="348" width="12" height="137" fill="#7a4923"/>
+  <rect x="682" y="348" width="14" height="137" fill="#7a4923"/>
+  <!-- Warm Interior Sofa & Pendant Light -->
+  <rect x="330" y="438" width="108" height="28" rx="6" fill="#7d4f28"/>
+  <circle cx="384" cy="390" r="10" fill="#fff3cf"/>
+  <line x1="384" y1="348" x2="384" y2="380" stroke="#472a13" stroke-width="2.5"/>
+  <circle cx="585" cy="392" r="11" fill="#fff3cf"/>
+  <line x1="585" y1="348" x2="585" y2="381" stroke="#472a13" stroke-width="2.5"/>
+  <!-- Infinity Pool -->
+  <polygon points="240,539 1025,539 1090,645 180,645" fill="url(#pool)"/>
+  <rect x="180" y="645" width="910" height="12" fill="#244845"/>
+  <!-- Water Reflections -->
+  <g stroke="#d5ede8" stroke-width="2" stroke-linecap="round" opacity="0.45">
+    <line x1="315" y1="572" x2="490" y2="572"/>
+    <line x1="560" y1="588" x2="720" y2="588"/>
+    <line x1="380" y1="612" x2="610" y2="612"/>
+    <line x1="775" y1="568" x2="910" y2="568"/>
+  </g>
+  <!-- Wooden Pool Loungers -->
+  <g>
+    <rect x="820" y="492" width="90" height="12" rx="4" fill="#8b552a"/>
+    <rect x="832" y="484" width="66" height="8" rx="3" fill="#f7f2e8"/>
+    <rect x="935" y="492" width="90" height="12" rx="4" fill="#8b552a"/>
+    <rect x="947" y="484" width="66" height="8" rx="3" fill="#f7f2e8"/>
+  </g>
+  <!-- Foreground Garden Grass -->
+  <path d="M0 645 L1200 645 L1200 720 L0 720 Z" fill="#183823"/>
+  <path d="M0 632 C160 618 290 658 470 648 C650 638 890 660 1200 630 L1200 720 L0 720 Z" fill="#14301e" opacity="0.72"/>
+  <!-- Subtle Frangipani Leaves -->
+  <g fill="#2d633d">
+    <ellipse cx="98" cy="635" rx="48" ry="18" transform="rotate(-18 98 635)"/>
+    <ellipse cx="145" cy="665" rx="54" ry="20" transform="rotate(-8 145 665)"/>
+    <ellipse cx="1095" cy="655" rx="52" ry="18" transform="rotate(14 1095 655)"/>
+  </g>
+</svg>

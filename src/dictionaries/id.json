@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "Villa Arunika Ubud",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -22,7 +22,10 @@
     "about": "Tentang",
     "contact": "Kontak",
     "menu": "Menu",
-    "language": "Bahasa"
+    "language": "Bahasa",
+    "services": "Villa & Paket",
+    "booking": "Booking",
+    "checkBooking": "Cek Booking"
   },
   "theme": {
     "label": "Tema",
@@ -31,28 +34,89 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
+    "title": "Ketenangan Lembah Sayan, Pesan Langsung Tanpa Perantara",
+    "subtitle": "Cek ketersediaan kalender secara langsung, pilih jadwal menginap, dan amankan villa pilihan Anda dengan DP 40% tanpa biaya komisi OTA.",
+    "description": "Jl. Raya Sanggingan, Kedewatan, Ubud, Bali",
     "templates": "Template",
     "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "deployNow": "Cek Ketersediaan",
+    "documentation": "Lihat Villa & Paket",
+    "unitsHeading": "Pilihan Villa, Suite & Retreat",
+    "unitsSubheading": "Empat ruang tenang yang dirancang dari kayu jati reklamasi dan batu alam Ubud.",
+    "viewAllUnits": "Lihat semua unit",
+    "compareHeading": "Mengapa Booking Langsung di Arunika",
+    "compareSubheading": "Transparansi jadwal, harga jujur tanpa komisi aplikasi, dan konfirmasi instan dalam satu alur.",
+    "compareColFeature": "Keuntungan",
+    "compareColDirect": "Booking Langsung",
+    "compareColOta": "Melalui OTA",
+    "galleryHeading": "Suasana di Villa Arunika",
+    "gallerySubheading": "Pagi berkabut di lembah sungai Ayung hingga malam tenang berlilin di teras pribadi.",
+    "reviewsHeading": "Cerita Tamu",
+    "reviewsSubheading": "Ulasan langsung dari tamu yang memesan melalui kalender resmi kami.",
+    "ctaHeading": "Siap mengamankan tanggal menginap Anda?",
+    "ctaSubheading": "Pilih tanggal di kalender real-time, kunci jadwal dengan DP 40%, dan terima kode reservasi instan."
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "Villa Arunika Ubud — Booking Langsung Boutique Villa & Retreat",
+    "description": "Pesan villa dan paket retreat di Ubud langsung tanpa komisi OTA. Kalender ketersediaan real-time anti-double booking, hitung DP 40% otomatis, dan konfirmasi instan."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, halaman atau kode reservasi yang Anda cari tidak tersedia.",
     "serverError": "Kesalahan Server",
     "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} Villa Arunika Ubud. Semua hak dilindungi.",
+    "madeWith": "Dibuat dengan",
+    "address": "Jl. Raya Sanggingan No. 28, Kedewatan, Ubud, Gianyar, Bali 80571",
+    "hours": "Resepsionis 07.00 – 22.00 WITA · Check-in 14.00 · Check-out 12.00",
+    "navHeading": "Navigasi",
+    "policyHeading": "Ketentuan Ringkas",
+    "policyDp": "DP 40% mengunci tanggal seketika",
+    "policyReschedule": "Reschedule gratis hingga H-7",
+    "policyOta": "Jaminan harga langsung tanpa komisi OTA"
+  },
+  "services": {
+    "pageTitle": "Villa, Suite & Paket Retreat",
+    "pageSubtitle": "Bandingkan kapasitas, fasilitas lengkap, serta tarif weekday dan weekend sebelum mengunci jadwal Anda.",
+    "allCategories": "Semua",
+    "villa": "Villa Privat",
+    "suite": "Suite Taman",
+    "retreat": "Paket Retreat",
+    "weekdayRate": "Weekday (Min–Kam)",
+    "weekendRate": "Weekend (Jum–Sab)",
+    "perNight": "/ malam",
+    "bookNow": "Pesan Sekarang",
+    "availableLabel": "Tersedia",
+    "limitedLabel": "Terbatas",
+    "bookedLabel": "Terisi sebagian",
+    "capacityLabel": "tamu",
+    "addonsHeading": "Tambahan Pengalaman (Add-on)",
+    "addonsSubheading": "Dapat ditambahkan langsung pada langkah pemilihan jadwal di halaman booking."
+  },
+  "booking": {
+    "pageTitle": "Reservasi Langsung",
+    "pageSubtitle": "Pilih unit, tentukan tanggal pada kalender real-time anti-double booking, lalu konfirmasi dengan DP 40% atau bayar lunas.",
+    "stepUnit": "Pilih Unit",
+    "stepSchedule": "Tanggal & Add-on",
+    "stepGuest": "Data Pemesan",
+    "stepPayment": "Pembayaran"
+  },
+  "confirmation": {
+    "pageTitle": "Konfirmasi Reservasi",
+    "badge": "Reservasi Terkonfirmasi",
+    "printButton": "Cetak / Simpan Tiket",
+    "whatsappButton": "Kirim ke WhatsApp",
+    "checkInInstructions": "Instruksi Check-in"
+  },
+  "lookup": {
+    "pageTitle": "Cek Status Reservasi",
+    "pageSubtitle": "Masukkan kode booking (contoh: ARU-2026-8412) atau nomor HP pemesan untuk melihat tiket dan sisa pembayaran.",
+    "placeholder": "Contoh: ARU-2026-8412 atau 081234567890",
+    "searchButton": "Cari Reservasi",
+    "emptyState": "Belum ada pencarian. Anda juga dapat mencoba kode contoh di bawah."
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",

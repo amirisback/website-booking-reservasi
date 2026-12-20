@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#e6e2d5"/>
+  <!-- Tropical Wall & Opening -->
+  <rect x="0" y="0" width="800" height="330" fill="#2c553b"/>
+  <rect x="0" y="0" width="120" height="540" fill="#d7ceba"/>
+  <rect x="680" y="0" width="120" height="540" fill="#d7ceba"/>
+  <!-- Bamboo Screen -->
+  <g fill="#1c3c28" opacity="0.75">
+    <rect x="195" y="0" width="14" height="330"/>
+    <rect x="260" y="0" width="10" height="330"/>
+    <rect x="520" y="0" width="12" height="330"/>
+    <rect x="585" y="0" width="16" height="330"/>
+  </g>
+  <!-- Stone Floor -->
+  <rect x="0" y="330" width="800" height="210" fill="#cfc5b2"/>
+  <!-- Natural Stone Bathtub -->
+  <ellipse cx="400" cy="378" rx="190" ry="68" fill="#8e8a80"/>
+  <ellipse cx="400" cy="364" rx="172" ry="52" fill="#e7efe9"/>
+  <ellipse cx="400" cy="366" rx="146" ry="38" fill="#709e94" opacity="0.75"/>
+  <!-- Frangipani Petals -->
+  <circle cx="352" cy="362" r="8" fill="#fffaf0"/>
+  <circle cx="395" cy="376" r="7" fill="#fffaf0"/>
+  <circle cx="448" cy="356" r="8" fill="#fffaf0"/>
+  <!-- Wooden Spa Stool -->
+  <rect x="570" y="390" width="76" height="44" rx="6" fill="#8b552a"/>
+  <rect x="584" y="378" width="48" height="12" rx="4" fill="#f7f3eb"/>
+</svg>

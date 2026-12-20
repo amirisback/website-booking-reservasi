@@ -1,0 +1,138 @@
+[
+  {
+    "id": "arunika-ridge-pool",
+    "slug": "arunika-ridge-pool",
+    "name": "Arunika Ridge Pool Villa",
+    "category": "villa",
+    "categoryLabel": "Villa Privat",
+    "tagline": "Infinity pool pribadi menghadap lembah hutan Sayan",
+    "description": "Villa satu kamar seluas 110 m² dengan kayu jati reklamasi, bathtub batu alam terbuka, serta dek sarapan pagi menghadap kanopi tropis Ubud.",
+    "image": "/images/villa-ridge-pool.svg",
+    "gallery": [
+      "/images/villa-ridge-pool.svg",
+      "/images/villa-pool-deck.svg",
+      "/images/villa-spa-pavilion.svg"
+    ],
+    "capacity": 2,
+    "bedrooms": 1,
+    "areaSqm": 110,
+    "minNights": 1,
+    "durationLabel": "Check-in 14.00 · Check-out 12.00",
+    "weekdayRate": 1850000,
+    "weekendRate": 2250000,
+    "otaRate": 2680000,
+    "checkInSlot": "14:00 WITA",
+    "checkOutSlot": "12:00 WITA",
+    "facilities": [
+      "Private infinity pool 7m",
+      "Sarapan organik Bali",
+      "Bathtub batu alam outdoor",
+      "Wi-Fi fiber 150 Mbps",
+      "Teh & kopi Kintamani",
+      "AC & kipas plafon jati"
+    ],
+    "featured": true
+  },
+  {
+    "id": "sawah-garden-suite",
+    "slug": "sawah-garden-suite",
+    "name": "Sawah Garden Suite",
+    "category": "suite",
+    "categoryLabel": "Suite Taman",
+    "tagline": "Terase kayu tenang tepat di tepi persawahan terasering",
+    "description": "Suite hangat seluas 68 m² untuk pasangan atau solo traveler yang mencari keheningan, pencahayaan alami melimpah, dan akses cepat ke kolam bersama.",
+    "image": "/images/villa-garden-suite.svg",
+    "gallery": [
+      "/images/villa-garden-suite.svg",
+      "/images/villa-pool-deck.svg",
+      "/images/villa-dining.svg"
+    ],
+    "capacity": 2,
+    "bedrooms": 1,
+    "areaSqm": 68,
+    "minNights": 1,
+    "durationLabel": "Check-in 14.00 · Check-out 12.00",
+    "weekdayRate": 1150000,
+    "weekendRate": 1450000,
+    "otaRate": 1760000,
+    "checkInSlot": "14:00 WITA",
+    "checkOutSlot": "12:00 WITA",
+    "facilities": [
+      "Balkon menghadap sawah",
+      "Sarapan organik harian",
+      "Rain shower semi-outdoor",
+      "Wi-Fi fiber 150 Mbps",
+      "Akses kolam air garam",
+      "Matras yoga bambu"
+    ],
+    "featured": true
+  },
+  {
+    "id": "teak-family-residence",
+    "slug": "teak-family-residence",
+    "name": "Teak Family Residence",
+    "category": "villa",
+    "categoryLabel": "Villa Keluarga",
+    "tagline": "Dua paviliun kamar tidur dengan ruang makan terbuka",
+    "description": "Hunian dua kamar tidur seluas 185 m² untuk keluarga atau grup kecil hingga 4 tamu. Dilengkapi dapur bersih, lounge santai, dan kolam renang privat luas.",
+    "image": "/images/villa-family-teak.svg",
+    "gallery": [
+      "/images/villa-family-teak.svg",
+      "/images/villa-dining.svg",
+      "/images/villa-pool-deck.svg"
+    ],
+    "capacity": 4,
+    "bedrooms": 2,
+    "areaSqm": 185,
+    "minNights": 1,
+    "durationLabel": "Check-in 14.00 · Check-out 12.00",
+    "weekdayRate": 2950000,
+    "weekendRate": 3500000,
+    "otaRate": 4200000,
+    "checkInSlot": "14:00 WITA",
+    "checkOutSlot": "12:00 WITA",
+    "facilities": [
+      "2 kamar king en-suite",
+      "Private pool 10m",
+      "Dapur & ruang makan semi-terbuka",
+      "Sarapan untuk 4 tamu",
+      "Ruang kerja menghadap taman",
+      "Parkir privat"
+    ],
+    "featured": true
+  },
+  {
+    "id": "jungle-sanctuary-retreat",
+    "slug": "jungle-sanctuary-retreat",
+    "name": "Jungle Sanctuary Retreat",
+    "category": "retreat",
+    "categoryLabel": "Paket Retreat",
+    "tagline": "Menginap di villa privat lengkap dengan sesi yoga dan spa Bali",
+    "description": "Paket pemulihan diri untuk dua tamu yang memadukan villa tepi hutan, 1 sesi yoga pagi privat, pijat tradisional Bali 90 menit, dan jamuan teh herbal sore.",
+    "image": "/images/villa-retreat.svg",
+    "gallery": [
+      "/images/villa-retreat.svg",
+      "/images/villa-spa-pavilion.svg",
+      "/images/villa-dining.svg"
+    ],
+    "capacity": 2,
+    "bedrooms": 1,
+    "areaSqm": 125,
+    "minNights": 2,
+    "durationLabel": "Minimal 2 malam · Termasuk spa & yoga",
+    "weekdayRate": 2450000,
+    "weekendRate": 2850000,
+    "otaRate": 3480000,
+    "checkInSlot": "14:00 WITA",
+    "checkOutSlot": "12:00 WITA",
+    "facilities": [
+      "Private plunge pool",
+      "Pijat Bali 90 menit (1x)",
+      "Sesi yoga pagi privat (1x)",
+      "Sarapan & teh herbal sore",
+      "Sound bath malam pilihan",
+      "Late check-out 13.00 WITA"
+    ],
+    "featured": true
+  }
+]

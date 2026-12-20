@@ -1,0 +1,23 @@
+{
+  "dpPercentage": 40,
+  "currency": "IDR",
+  "whatsappNumber": "6281238904512",
+  "checkInSlots": ["14:00 WITA", "15:00 WITA", "16:00 WITA", "18:00 WITA"],
+  "checkOutSlots": ["10:00 WITA", "11:00 WITA", "12:00 WITA"],
+  "maintenanceBlocks": [
+    {
+      "unitId": "arunika-ridge-pool",
+      "checkIn": "2027-01-12",
+      "checkOut": "2027-01-14",
+      "reason": "Perawatan kolam infinity & kayu dek"
+    }
+  ],
+  "limitedDates": [
+    { "date": "2026-12-25", "note": "Musim libur Natal" },
+    { "date": "2026-12-26", "note": "Musim libur Natal" },
+    { "date": "2026-12-30", "note": "Menjelang Tahun Baru" },
+    { "date": "2026-12-31", "note": "Malam Tahun Baru" },
+    { "date": "2027-01-01", "note": "Libur Tahun Baru" },
+    { "date": "2027-01-02", "note": "Akhir pekan tinggi" }
+  ]
+}
