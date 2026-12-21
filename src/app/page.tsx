@@ -21,17 +21,17 @@ import {
 
 const GALLERY_ITEMS = [
   {
-    src: "/images/villa-pool-deck.svg",
+    src: "/images/villa-pool-deck.webp",
     alt: "Sarapan terapung di atas kolam batu alam Villa Arunika Ubud",
     caption: "Floating breakfast pagi hari",
   },
   {
-    src: "/images/villa-spa-pavilion.svg",
+    src: "/images/villa-spa-pavilion.webp",
     alt: "Bathtub batu alam terbuka dengan kelopak frangipani di paviliun spa",
     caption: "Paviliun spa & batu alam",
   },
   {
-    src: "/images/villa-dining.svg",
+    src: "/images/villa-dining.webp",
     alt: "Makan malam berlilin di dek kayu tropis saat senja di Ubud",
     caption: "Makan malam teras privat",
   },
@@ -76,7 +76,7 @@ export default async function HomePage() {
             <div className="min-w-0 lg:col-span-7">
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-border bg-secondary">
                 <Image
-                  src="/images/hero-ubud-valley.svg"
+                  src="/images/hero-ubud-valley.webp"
                   alt="Pemandangan pagi Villa Arunika Ubud menghadap lembah hijau Sayan"
                   fill
                   preload

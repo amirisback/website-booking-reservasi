@@ -7,11 +7,11 @@
     "categoryLabel": "Villa Privat",
     "tagline": "Infinity pool pribadi menghadap lembah hutan Sayan",
     "description": "Villa satu kamar seluas 110 m² dengan kayu jati reklamasi, bathtub batu alam terbuka, serta dek sarapan pagi menghadap kanopi tropis Ubud.",
-    "image": "/images/villa-ridge-pool.svg",
+    "image": "/images/villa-ridge-pool.webp",
     "gallery": [
-      "/images/villa-ridge-pool.svg",
-      "/images/villa-pool-deck.svg",
-      "/images/villa-spa-pavilion.svg"
+      "/images/villa-ridge-pool.webp",
+      "/images/villa-pool-deck.webp",
+      "/images/villa-spa-pavilion.webp"
     ],
     "capacity": 2,
     "bedrooms": 1,
@@ -41,11 +41,11 @@
     "categoryLabel": "Suite Taman",
     "tagline": "Terase kayu tenang tepat di tepi persawahan terasering",
     "description": "Suite hangat seluas 68 m² untuk pasangan atau solo traveler yang mencari keheningan, pencahayaan alami melimpah, dan akses cepat ke kolam bersama.",
-    "image": "/images/villa-garden-suite.svg",
+    "image": "/images/villa-garden-suite.webp",
     "gallery": [
-      "/images/villa-garden-suite.svg",
-      "/images/villa-pool-deck.svg",
-      "/images/villa-dining.svg"
+      "/images/villa-garden-suite.webp",
+      "/images/villa-pool-deck.webp",
+      "/images/villa-dining.webp"
     ],
     "capacity": 2,
     "bedrooms": 1,
@@ -75,11 +75,11 @@
     "categoryLabel": "Villa Keluarga",
     "tagline": "Dua paviliun kamar tidur dengan ruang makan terbuka",
     "description": "Hunian dua kamar tidur seluas 185 m² untuk keluarga atau grup kecil hingga 4 tamu. Dilengkapi dapur bersih, lounge santai, dan kolam renang privat luas.",
-    "image": "/images/villa-family-teak.svg",
+    "image": "/images/villa-family-teak.webp",
     "gallery": [
-      "/images/villa-family-teak.svg",
-      "/images/villa-dining.svg",
-      "/images/villa-pool-deck.svg"
+      "/images/villa-family-teak.webp",
+      "/images/villa-dining.webp",
+      "/images/villa-pool-deck.webp"
     ],
     "capacity": 4,
     "bedrooms": 2,
@@ -109,11 +109,11 @@
     "categoryLabel": "Paket Retreat",
     "tagline": "Menginap di villa privat lengkap dengan sesi yoga dan spa Bali",
     "description": "Paket pemulihan diri untuk dua tamu yang memadukan villa tepi hutan, 1 sesi yoga pagi privat, pijat tradisional Bali 90 menit, dan jamuan teh herbal sore.",
-    "image": "/images/villa-retreat.svg",
+    "image": "/images/villa-retreat.webp",
     "gallery": [
-      "/images/villa-retreat.svg",
-      "/images/villa-spa-pavilion.svg",
-      "/images/villa-dining.svg"
+      "/images/villa-retreat.webp",
+      "/images/villa-spa-pavilion.webp",
+      "/images/villa-dining.webp"
     ],
     "capacity": 2,
     "bedrooms": 1,
